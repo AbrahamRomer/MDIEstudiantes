@@ -1,0 +1,14 @@
+C:\Users\HP\Desktop\Visual 1 2025\MDIEstudiantes\MDIEstudiantes\obj\Debug\MDIEstudiantes.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\Visual 1 2025\MDIEstudiantes\MDIEstudiantes\obj\Debug\MDIEstudiantes.Form1.resources
+C:\Users\HP\Desktop\Visual 1 2025\MDIEstudiantes\MDIEstudiantes\obj\Debug\MDIEstudiantes.Form2.resources
+C:\Users\HP\Desktop\Visual 1 2025\MDIEstudiantes\MDIEstudiantes\obj\Debug\MDIEstudiantes.Form3.resources
+C:\Users\HP\Desktop\Visual 1 2025\MDIEstudiantes\MDIEstudiantes\obj\Debug\MDIEstudiantes.Form4.resources
+C:\Users\HP\Desktop\Visual 1 2025\MDIEstudiantes\MDIEstudiantes\obj\Debug\MDIEstudiantes.Properties.Resources.resources
+C:\Users\HP\Desktop\Visual 1 2025\MDIEstudiantes\MDIEstudiantes\obj\Debug\MDIEstudiantes.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\Visual 1 2025\MDIEstudiantes\MDIEstudiantes\obj\Debug\MDIEstudiantes.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Visual 1 2025\MDIEstudiantes\MDIEstudiantes\bin\Debug\MDIEstudiantes.exe.config
+C:\Users\HP\Desktop\Visual 1 2025\MDIEstudiantes\MDIEstudiantes\bin\Debug\MDIEstudiantes.exe
+C:\Users\HP\Desktop\Visual 1 2025\MDIEstudiantes\MDIEstudiantes\bin\Debug\MDIEstudiantes.pdb
+C:\Users\HP\Desktop\Visual 1 2025\MDIEstudiantes\MDIEstudiantes\obj\Debug\MDIEstudiantes.exe
+C:\Users\HP\Desktop\Visual 1 2025\MDIEstudiantes\MDIEstudiantes\obj\Debug\MDIEstudiantes.pdb
+C:\Users\HP\Desktop\Visual 1 2025\MDIEstudiantes\MDIEstudiantes\obj\Debug\MDIEstudiantes.exe.config
